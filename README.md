@@ -7,5 +7,5 @@ I am a Computer Science student at California State University, Fullerton, gradu
 - **Frameworks/Libraries:** .NET Core 8, React, Qt
 
 ### 📫 Let's Connect
-- **LinkedIn:** [www.linkedin.com/in/antonio-patrick-calderon-766a93361]
+- **LinkedIn:** www.linkedin.com/in/antonio-patrick-calderon-766a93361
 - **Email:** calderon.antoniop410@gmail.com
