@@ -1,6 +1,6 @@
 # Hi, I'm AP! 👋
 
-I am a Computer Science student at California State University, Fullerton, graduating in January 2027. Currently, Currently learning C# ASP.NET
+I am a Computer Science student at California State University, Fullerton, graduating in January 2027. Currently learning C# ASP.NET
 
 ### 🛠 Tech Stack
 - **Languages:** C++, C#, JavaScript, SQL, HTML/CSS
